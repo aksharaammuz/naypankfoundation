@@ -1,0 +1,608 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#ffffff;
+
+    color:#333;
+
+    line-height:1.8;
+
+}
+
+
+
+/* NAVBAR */
+
+.navbar{
+
+    background:#0f2c70;
+
+    padding:18px 10%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 3px 12px rgba(0,0,0,0.08);
+
+}
+
+.logo{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+    text-decoration:none;
+
+}
+
+.logo img{
+
+    width:55px;
+
+}
+
+.logo h1{
+
+    color:white;
+
+    font-size:24px;
+
+    margin:0;
+
+}
+
+.logo span{
+
+    color:rgb(255,152,0);
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.navbar ul{
+
+    display:flex;
+
+    gap:30px;
+
+    list-style:none;
+
+}
+
+.navbar ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:500;
+
+    position:relative;
+
+    transition:.3s;
+
+}
+
+.navbar ul li a:hover{
+
+    color:rgb(255,152,0);
+
+}
+
+.navbar ul li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-5px;
+
+    width:0;
+
+    height:2px;
+
+    background:rgb(255,152,0);
+
+    transition:.3s;
+
+}
+
+.navbar ul li a:hover::after{
+
+    width:100%;
+
+}
+
+
+
+/* HERO */
+
+.hero{
+
+    text-align:center;
+
+    padding:90px 20px 70px;
+
+}
+
+.hero h1{
+
+    color:#0f2c70;
+
+    font-size:58px;
+
+    margin-bottom:15px;
+
+    position:relative;
+
+}
+
+.hero h1::after{
+
+    content:"";
+
+    width:90px;
+
+    height:4px;
+
+    background:rgb(255,152,0);
+
+    display:block;
+
+    margin:18px auto 0;
+
+    border-radius:10px;
+
+}
+
+.hero p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:#555;
+
+    font-size:20px;
+
+}
+
+
+
+/* MAIN SECTION */
+
+.main-section{
+
+    width:85%;
+
+    margin:auto;
+
+    display:flex;
+
+    gap:60px;
+
+    align-items:center;
+
+    margin-bottom:100px;
+
+}
+
+
+
+/* FOUNDER */
+
+.founder{
+
+    flex:1;
+
+}
+
+.founder h2{
+
+    color:#0f2c70;
+
+    font-size:36px;
+
+    margin-bottom:30px;
+
+}
+
+.founder p{
+
+    margin-bottom:20px;
+
+    color:#444;
+
+    font-size:17px;
+
+}
+
+.signature{
+
+    margin-top:40px;
+
+}
+
+.signature h3{
+
+    color:#0f2c70;
+
+    margin-bottom:5px;
+
+}
+
+.signature span{
+
+    color:rgb(255,152,0);
+
+    font-weight:600;
+
+}
+
+
+
+/* DONATION BOX */
+
+.donate-box{
+
+    width:420px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:22px;
+
+    border-top:6px solid rgb(255,152,0);
+
+    box-shadow:
+
+    0 15px 45px
+
+    rgba(15,44,112,0.12);
+
+}
+
+.donate-box h2{
+
+    color:#0f2c70;
+
+    margin-bottom:30px;
+
+    text-align:center;
+
+}
+
+
+
+.donate-box input,
+
+.donate-box textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    margin-bottom:18px;
+
+    font-size:15px;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+.donate-box input:focus,
+
+.donate-box textarea:focus{
+
+    outline:none;
+
+    border:2px solid rgb(255,152,0);
+
+}
+
+
+
+/* DONATION AMOUNTS */
+
+.amounts{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-bottom:20px;
+
+}
+
+.amounts button{
+
+    flex:1;
+
+    padding:12px;
+
+    background:white;
+
+    border:2px solid #0f2c70;
+
+    color:#0f2c70;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.amounts button:hover{
+
+    background:rgb(255,152,0);
+
+    border-color:rgb(255,152,0);
+
+    color:white;
+
+}
+
+
+
+/* DONATE BUTTON */
+
+.donate-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    background:rgb(255,152,0);
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.donate-btn:hover{
+
+    background:#0f2c70;
+
+    transform:translateY(-3px);
+
+}
+
+
+
+/* IMPACT */
+
+.impact{
+
+    width:85%;
+
+    margin:100px auto;
+
+    text-align:center;
+
+}
+
+.impact h2{
+
+    color:#0f2c70;
+
+    font-size:40px;
+
+    margin-bottom:50px;
+
+}
+
+.cards{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+.card{
+
+    flex:1;
+
+    padding:40px 30px;
+
+    border-radius:20px;
+
+    background:white;
+
+    box-shadow:
+
+    0 10px 35px
+
+    rgba(15,44,112,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card::before{
+
+    content:"";
+
+    width:14px;
+
+    height:14px;
+
+    background:rgb(248, 247, 246);
+
+    border-radius:50%;
+
+    display:block;
+
+    margin:0 auto 18px;
+
+}
+
+.card h3{
+
+    color:#0f2c70;
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:#555;
+
+}
+
+
+
+/* FOOTER */
+
+footer{
+
+    background:#0f2c70;
+
+    color:white;
+
+    text-align:center;
+
+    padding:45px 20px;
+
+}
+
+footer p{
+
+    margin-bottom:8px;
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .main-section{
+
+        flex-direction:column;
+
+    }
+
+    .donate-box{
+
+        width:100%;
+
+    }
+
+    .cards{
+
+        flex-direction:column;
+
+    }
+
+    .hero h1{
+
+        font-size:42px;
+
+    }
+
+}
+/* BACK BUTTON */
+
+.back-home{
+
+    text-align:center;
+
+    margin:50px 0;
+
+}
+
+.back-btn{
+
+    display:inline-block;
+
+    padding:12px 30px;
+
+    background:#ff9800;
+
+    color:white;
+
+    border:2px solid #ff9800;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    transition:0.3s ease;
+
+}
+
+.back-btn:hover{
+
+    background:#0f2c70;
+
+    border-color:#0f2c70;
+
+    color:white;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(255,152,0,0.25);
+
+}

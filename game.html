@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Nayepankh Foundation</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+  }
+
+  header {
+    background: #0f2c70;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+
+  header span {
+    color: #ff9800;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+  }
+
+  .section {
+    margin: 30px 0;
+    padding: 20px;
+    border-left: 6px solid #ff9800;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+
+  h2 {
+    color: #0f2c70;
+  }
+
+  input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+  }
+
+  button {
+    background: #ff9800;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #e68900;
+  }
+
+  .social {
+    text-align: center;
+    margin-top: 30px;
+  }
+
+  .social a {
+    display: inline-block;
+    margin: 8px;
+    color: #0f2c70;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  .whatsapp {
+    display: block;
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  .whatsapp a {
+    background: #25D366;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .social-icons {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.social-icons a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  height: 45px;
+  margin: 8px;
+  border-radius: 50%;
+  background: #0f2c70;
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  transform: translateY(-4px);
+}
+
+/* platform colors on hover */
+.ig:hover { background: #E1306C; }
+.li:hover { background: #0077b5; }
+.yt:hover { background: #FF0000; }
+.fb:hover { background: #1877F2; }
+.x:hover { background: #000000; }
+.wa:hover { background: #25D366; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌱 Nayepankh Foundation</h1>
+  <p>Internship & Volunteer Registration Portal</p>
+</header>
+
+<div class="container">
+
+  <!-- VOLUNTEER FORM -->
+  <div class="section">
+    <h2>🙌 Volunteer Registration</h2>
+
+    <input type="text" id="vname" placeholder="Full Name">
+    <input type="email" id="vemail" placeholder="Email">
+    <input type="text" id="vphone" placeholder="Phone Number">
+    <textarea id="vskills" placeholder="Your Skills / Interest"></textarea>
+
+    <button onclick="submitVolunteer()">Submit Volunteer Form</button>
+  </div>
+
+  <!-- INTERNSHIP FORM -->
+  <div class="section">
+    <h2>💼 Internship Registration</h2>
+
+    <input type="text" id="iname" placeholder="Full Name">
+    <input type="email" id="iemail" placeholder="Email">
+
+    <select id="role">
+      <option>Web Development</option>
+      <option>Social Media</option>
+      <option>Content Writing</option>
+      <option>Design</option>
+    </select>
+
+    <textarea id="iexp" placeholder="Why do you want this internship?"></textarea>
+
+    <button onclick="submitIntern()">Submit Internship Form</button>
+  </div>
+
+  <!-- WHATSAPP -->
+  <div class="whatsapp">
+    <a href="https://whatsapp.com/channel/0029VaecYqtFCCoV1BeUNq2p" target="_blank">
+      💬 Join WhatsApp Channel
+    </a>
+  </div>
+
+  <!-- SOCIAL LINKS -->
+ <div class="social-icons">
+
+  <a href="https://www.instagram.com/nayepankhfoundation" target="_blank" class="ig">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <a href="https://www.linkedin.com/company/nayepankh" target="_blank" class="li">
+    <i class="fa-brands fa-linkedin-in"></i>
+  </a>
+
+  <a href="https://youtube.com/@nayepankhfoundation" target="_blank" class="yt">
+    <i class="fa-brands fa-youtube"></i>
+  </a>
+
+  <a href="https://facebook.com/nayepankhfoundation" target="_blank" class="fb">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+
+  <a href="https://x.com/nayepankh" target="_blank" class="x">
+    <i class="fa-brands fa-x-twitter"></i>
+  </a>
+
+  <a href="https://whatsapp.com/channel/0029VaecYqtFCCoV1BeUNq2p" target="_blank" class="wa">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+</div>
+
+<script>
+function submitVolunteer() {
+  let name = document.getElementById("vname").value;
+
+  if(name === "") {
+    alert("Please fill name");
+    return;
+  }
+
+  alert("Volunteer form submitted successfully ✅");
+}
+
+function submitIntern() {
+  let name = document.getElementById("iname").value;
+
+  if(name === "") {
+    alert("Please fill name");
+    return;
+  }
+
+  alert("Internship form submitted successfully ✅");
+}
+</script>
+
+</body>
+</html>
